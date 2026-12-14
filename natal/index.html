@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#c4161c">
 <title>Deu Natal | Pare de pagar caro nos presentes de Natal</title>
-<meta name="description" content="Todo dia a gente caça as maiores promoções de Natal do Mercado Livre e manda direto no seu WhatsApp. Você só escolhe, compra e economiza até 67%.">
+<meta name="description" content="Todo dia a gente caça as maiores promoções de presentes, eletrônicos, beleza, brinquedos e decoração no Mercado Livre e manda direto no seu WhatsApp. Você só escolhe, compra e economiza até 67%.">
 <meta property="og:title" content="Deu Natal: Pare de pagar caro nos presentes de Natal">
 <meta property="og:image" content="logo.webp">
 <!-- Meta Pixel: Grupos de Achadinhos - Pixel -->
@@ -177,31 +177,44 @@ footer{text-align:center;font-size:12.5px;color:var(--mut);padding:24px 18px 8px
 @keyframes gal{to{transform:translateX(-50%)}}
 @keyframes kb{to{transform:scale(1.12)}}
 .final{position:relative;overflow:hidden;background:linear-gradient(180deg,color-mix(in srgb,var(--d) 70%,transparent),var(--d)),var(--fb) center/cover;padding-top:120px}
-.mfin{position:absolute;top:8px;left:50%;width:104px;transform:translateX(-50%)}
+.mfin{position:absolute;top:4px;left:50%;width:118px;transform:translateX(-50%)}
 .of{transition:transform .2s}
 .of:hover{transform:translateY(-4px)}
 .phone{animation:float 5s ease-in-out infinite}
 @keyframes float{50%{transform:translateY(-8px)}}
 
-/* mascote */
-.mbox{position:absolute;right:-4px;bottom:22px;width:118px;z-index:3;pointer-events:none}
+/* personagens */
+.hero{padding-bottom:150px}
+.mbox{position:absolute;right:4px;bottom:22px;width:140px;z-index:3;pointer-events:none}
 .masc{width:100%;height:auto;overflow:visible}
-.masc .body{animation:hop 2.4s ease-in-out infinite;transform-origin:80px 168px}
-.masc .shadow{animation:shadow 2.4s ease-in-out infinite;transform-origin:80px 172px}
-.masc .arm-r{animation:wave 1.2s ease-in-out infinite;transform-origin:122px 108px}
-.masc .ear-l{animation:earl 1.6s ease-in-out infinite;transform-origin:50px 48px}
-.masc .ear-r{animation:earr 1.6s ease-in-out infinite;transform-origin:110px 48px}
+.masc .body{animation:hop 2.4s ease-in-out infinite;transform-box:view-box;transform-origin:50% 95%}
+.masc .shadow{animation:shadow 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.masc .arm-r{animation:wave 1.1s ease-in-out infinite;transform-box:fill-box;transform-origin:0% 100%}
+.masc .ear-l{animation:earl 1.5s ease-in-out infinite;transform-box:fill-box;transform-origin:80% 10%}
+.masc .ear-r{animation:earr 1.5s ease-in-out infinite;transform-box:fill-box;transform-origin:20% 10%}
+.masc .tail{animation:tail .35s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:0% 90%}
+.masc .ctail{animation:ctail 1.6s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:100% 0%}
 .masc .eye{animation:blink 4s infinite;transform-box:fill-box;transform-origin:center}
-.masc .tongue{animation:tongue 1.2s ease-in-out infinite;transform-box:fill-box;transform-origin:top}
-@keyframes hop{0%,100%{transform:translateY(0)}45%{transform:translateY(-10px) rotate(-2deg)}55%{transform:translateY(-10px) rotate(2deg)}}
-@keyframes shadow{0%,100%{transform:scaleX(1);opacity:1}50%{transform:scaleX(.8);opacity:.6}}
-@keyframes wave{0%,100%{transform:rotate(0)}50%{transform:rotate(-24deg)}}
-@keyframes earl{0%,100%{transform:rotate(0)}50%{transform:rotate(10deg)}}
-@keyframes earr{0%,100%{transform:rotate(0)}50%{transform:rotate(-10deg)}}
+.masc .tongue{animation:tongue 1.1s ease-in-out infinite;transform-box:fill-box;transform-origin:top}
+.masc .pom{animation:pom 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.masc .mouth{animation:hoho 1.2s ease-in-out infinite;transform-box:fill-box;transform-origin:top}
+.masc .sack{animation:sack 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.masc .cat{animation:hop 2.4s .5s ease-in-out infinite;transform-box:view-box;transform-origin:20% 95%}
+@keyframes hop{0%,100%{transform:translateY(0)}45%{transform:translateY(-8px) rotate(-2deg)}55%{transform:translateY(-8px) rotate(2deg)}}
+@keyframes shadow{0%,100%{transform:scaleX(1);opacity:1}50%{transform:scaleX(.82);opacity:.6}}
+@keyframes wave{0%,100%{transform:rotate(0)}50%{transform:rotate(-26deg)}}
+@keyframes earl{0%,100%{transform:rotate(0)}50%{transform:rotate(12deg)}}
+@keyframes earr{0%,100%{transform:rotate(0)}50%{transform:rotate(-12deg)}}
+@keyframes tail{from{transform:rotate(-14deg)}to{transform:rotate(16deg)}}
+@keyframes ctail{from{transform:rotate(-8deg)}to{transform:rotate(10deg)}}
 @keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
 @keyframes tongue{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.35)}}
-.fala{position:absolute;right:100px;bottom:138px;background:#fff;color:var(--ink);font-weight:900;font-size:14px;line-height:1.2;padding:9px 12px;border-radius:16px 16px 4px 16px;box-shadow:0 8px 18px rgba(0,0,0,.2);width:max-content;max-width:170px;text-align:left;animation:fala .5s 1.1s cubic-bezier(.2,1.5,.4,1) both;z-index:3}
+@keyframes pom{0%,100%{transform:translate(0,0)}50%{transform:translate(3px,4px)}}
+@keyframes hoho{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.7)}}
+@keyframes sack{0%,100%{transform:rotate(0)}50%{transform:rotate(-5deg)}}
+.fala{position:absolute;right:146px;bottom:84px;background:#fff;color:var(--ink);font-weight:900;font-size:14px;line-height:1.2;padding:10px 13px;border-radius:16px 16px 4px 16px;box-shadow:0 8px 18px rgba(0,0,0,.2);width:max-content;max-width:190px;text-align:left;animation:fala .5s 1.1s cubic-bezier(.2,1.5,.4,1) both,falab 3s 2s ease-in-out infinite;z-index:3}
 @keyframes fala{from{transform:scale(0) translateY(10px);opacity:0}}
+@keyframes falab{50%{transform:translateY(-4px)}}
 
 </style>
 </head>
@@ -214,39 +227,49 @@ footer{text-align:center;font-size:12.5px;color:var(--mut);padding:24px 18px 8px
     <img class="logo" src="logo.webp" alt="Deu Natal" width="112" height="112">
     <span class="kicker">🎄 GRUPO GRATUITO DE OFERTAS DE NATAL</span>
     <h1>Pare de pagar <mark>caro</mark> nos presentes de Natal</h1>
-    <p class="sub">Todo dia a gente caça as maiores promoções de Natal do Mercado Livre e manda direto no seu WhatsApp. Você só escolhe, compra e economiza até 67%.</p>
+    <p class="sub">Todo dia a gente caça as maiores promoções de presentes, eletrônicos, beleza, brinquedos e decoração no Mercado Livre e manda direto no seu WhatsApp. Você só escolhe, compra e economiza até 67%.</p>
     <a class="cta js-entrar" href="https://chat.whatsapp.com/IgUKBs9BCFE9v68kuc0Kn1"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.4 14.6 14.6 0 0 0 5.6 5c2.1.9 2.9 1 4 .8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg><span>QUERO ENTRAR NO GRUPO</span><i class="shine"></i></a>
     <div class="trust"><span>✓ 100% grátis</span><span>✓ Só admins postam</span><span>✓ Sai quando quiser</span></div>
   </div>
-  <div class="mbox" aria-hidden="true"><svg class="masc" viewBox="0 0 160 180" role="img" aria-label="Mascote Presentinho acenando">
-  <ellipse cx="80" cy="172" rx="46" ry="7" fill="rgba(0,0,0,.18)" class="shadow"/>
+  <div class="mbox" aria-hidden="true"><svg class="masc" viewBox="0 0 200 220" role="img" aria-label="Noelzinho, um Papai Noel acenando">
+  <ellipse class="shadow" cx="100" cy="212" rx="62" ry="7" fill="rgba(0,0,0,.2)"/>
   <g class="body">
-    <g class="arm arm-r"><path d="M126 104c14-8 22-22 24-36" stroke="#b5121a" stroke-width="11" stroke-linecap="round" fill="none"/><circle cx="150" cy="64" r="9" fill="#fff"/></g>
-    <path d="M34 106c-12 6-18 18-18 30" stroke="#b5121a" stroke-width="11" stroke-linecap="round" fill="none"/><circle cx="16" cy="138" r="9" fill="#fff"/>
-    <rect x="28" y="72" width="104" height="92" rx="14" fill="#e3172a"/>
-    <rect x="28" y="72" width="104" height="92" rx="14" fill="url(#gl)" opacity=".35"/>
-    <rect x="72" y="72" width="16" height="92" fill="#ffd23f"/>
-    <rect x="22" y="62" width="116" height="24" rx="8" fill="#ff3b4a"/>
-    <rect x="72" y="62" width="16" height="24" fill="#ffc400"/>
-    <g class="eye"><ellipse cx="56" cy="112" rx="7" ry="9" fill="#2e100e"/><circle cx="58" cy="109" r="2.5" fill="#fff"/></g>
-    <g class="eye"><ellipse cx="104" cy="112" rx="7" ry="9" fill="#2e100e"/><circle cx="106" cy="109" r="2.5" fill="#fff"/></g>
-    <circle cx="44" cy="128" r="7" fill="#ff8a95" opacity=".7"/><circle cx="116" cy="128" r="7" fill="#ff8a95" opacity=".7"/>
-    <path d="M66 130q14 14 28 0" stroke="#2e100e" stroke-width="5" stroke-linecap="round" fill="none"/>
-    <g class="hat"><path d="M38 64c4-34 36-50 64-38 12 6 18 18 22 30l-10 6c-6-12-14-18-26-20z" fill="#e3172a"/>
-      <path d="M30 66c20-10 70-12 96-2v12c-28-10-74-8-96 2z" fill="#fff"/><circle cx="118" cy="56" r="11" fill="#fff"/></g>
+    <g class="sack"><path d="M18 150c-6-30 10-52 30-52s34 22 28 52c-3 16-14 22-29 22s-26-6-29-22z" fill="#8a5a2b"/>
+      <path d="M30 104c10-8 26-8 36 0" stroke="#5e3b18" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <rect x="34" y="84" width="16" height="16" rx="2" fill="#1faa59"/><rect x="40" y="84" width="4" height="16" fill="#ffd23f"/>
+      <rect x="50" y="88" width="14" height="13" rx="2" fill="#2f7de1"/><rect x="55" y="88" width="4" height="13" fill="#fff"/></g>
+    <rect x="80" y="178" width="16" height="22" rx="4" fill="#c4161c"/><rect x="104" y="178" width="16" height="22" rx="4" fill="#c4161c"/>
+    <path d="M74 198h26v10H70a4 4 0 0 1 4-10z" fill="#1f1414"/><path d="M100 198h26a4 4 0 0 1 4 10h-30z" fill="#1f1414"/>
+    <ellipse cx="100" cy="150" rx="46" ry="40" fill="#e3172a"/>
+    <rect x="96" y="112" width="8" height="74" fill="#fff" opacity=".95"/>
+    <rect x="54" y="152" width="92" height="12" fill="#1f1414"/><rect x="90" y="149" width="20" height="18" rx="3" fill="#ffd23f"/><rect x="95" y="153" width="10" height="10" rx="1" fill="#1f1414"/>
+    <path d="M58 182q42 12 84 0" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round"/>
+    <path d="M62 132c-12 6-18 14-20 24" stroke="#e3172a" stroke-width="14" stroke-linecap="round" fill="none"/><circle cx="42" cy="158" r="8" fill="#fff"/>
+    <g class="arm arm-r"><path d="M140 130c14-6 22-18 26-32" stroke="#e3172a" stroke-width="14" stroke-linecap="round" fill="none"/>
+      <circle cx="167" cy="94" r="9" fill="#fff"/></g>
+    <circle cx="100" cy="82" r="34" fill="#ffd4b8"/>
+    <path d="M66 86c2 34 22 50 34 50s32-16 34-50c-8 6-18 8-34 8s-26-2-34-8z" fill="#fff"/>
+    <path class="mouth" d="M92 102q8 7 16 0" stroke="#7a2e1f" stroke-width="3.5" fill="#c0392b" stroke-linecap="round"/>
+    <ellipse cx="100" cy="88" rx="8" ry="6.5" fill="#f6a38a"/>
+    <path d="M82 94q8-6 16 0" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M102 94q8-6 16 0" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <g class="eye"><ellipse cx="88" cy="74" rx="4.5" ry="6" fill="#2e100e"/><circle cx="89.5" cy="72" r="1.6" fill="#fff"/></g>
+    <g class="eye"><ellipse cx="112" cy="74" rx="4.5" ry="6" fill="#2e100e"/><circle cx="113.5" cy="72" r="1.6" fill="#fff"/></g>
+    <circle cx="80" cy="86" r="5" fill="#ff8a8a" opacity=".55"/><circle cx="120" cy="86" r="5" fill="#ff8a8a" opacity=".55"/>
+    <path d="M80 64q8-5 14-1M106 63q6-4 14 1" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <g class="hat"><path d="M66 62c2-30 26-46 52-38 14 5 24 18 28 34l-14 4c-6-14-16-20-30-20z" fill="#e3172a"/>
+      <rect x="62" y="54" width="76" height="16" rx="8" fill="#fff"/><circle class="pom" cx="148" cy="60" r="10" fill="#fff"/></g>
   </g>
-  <defs><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
 </svg></div>
-  <p class="fala" aria-hidden="true">Bora economizar no Natal? 🎁</p>
+  <p class="fala" aria-hidden="true">Ho ho ho! Presente bom e barato aqui! 🎁</p>
 </header>
 
-<div class="ticker" aria-hidden="true"><div><span>Árvore de Natal <b>-67%</b></span><span>Árvore Pinheiro Canadense <b>-67%</b></span><span>Cordão de luz <b>-54%</b></span><span>Árvore de Natal <b>-53%</b></span><span>Árvore de Natal <b>-47%</b></span><span>Kit enfeites de <b>-38%</b></span><span>Árvore de Natal <b>-67%</b></span><span>Árvore Pinheiro Canadense <b>-67%</b></span><span>Cordão de luz <b>-54%</b></span><span>Árvore de Natal <b>-53%</b></span><span>Árvore de Natal <b>-47%</b></span><span>Kit enfeites de <b>-38%</b></span></div></div>
+<div class="ticker" aria-hidden="true"><div><span>Árvore de Natal <b>-67%</b></span><span>Cama elástica pula-pula <b>-65%</b></span><span>Kit Eudora Siàge <b>-54%</b></span><span>Cordão de luz <b>-54%</b></span><span>Echo Spot com <b>-47%</b></span><span>Caixa de som <b>-44%</b></span><span>Perfume Rabanne Million <b>-41%</b></span><span>Boneca Bebê Reborn <b>-41%</b></span><span>Árvore de Natal <b>-67%</b></span><span>Cama elástica pula-pula <b>-65%</b></span><span>Kit Eudora Siàge <b>-54%</b></span><span>Cordão de luz <b>-54%</b></span><span>Echo Spot com <b>-47%</b></span><span>Caixa de som <b>-44%</b></span><span>Perfume Rabanne Million <b>-41%</b></span><span>Boneca Bebê Reborn <b>-41%</b></span></div></div>
 
 <main class="wrap">
   <div class="eco-box rv">
-    <small>Só nessas 6 ofertas, a economia foi de</small>
-    <strong class="js-count" data-v="1104.57">R$ 1.104,57</strong>
-    <p>Pagando <b>R$ 733,03</b> em vez de R$ 1.837,60</p>
+    <small>Só nessas 8 ofertas, a economia foi de</small>
+    <strong class="js-count" data-v="2868.99">R$ 2.868,99</strong>
+    <p>Pagando <b>R$ 3.008,82</b> em vez de R$ 5.877,81</p>
   </div>
   <div class="count rv" data-target="2026-12-25T00:00:00-03:00"><small>Faltam para o Natal</small>
   <div class="cd"><span><b data-u="d">--</b>dias</span><span><b data-u="h">--</b>horas</span><span><b data-u="m">--</b>min</span><span><b data-u="s">--</b>seg</span></div>
@@ -254,7 +277,7 @@ footer{text-align:center;font-size:12.5px;color:var(--mut);padding:24px 18px 8px
 
   <section>
     <h2 class="rv">O preço do Natal sobe. A promoção boa some em horas.</h2>
-    <ul class="dor"><li class="rv">Árvore, enfeite e presente ficam mais caros a cada dia que o Natal chega perto.</li><li class="rv">As melhores promoções duram poucas horas e acabam no estoque.</li><li class="rv">Ninguém tem tempo de ficar procurando cupom e comparando preço.</li></ul>
+    <ul class="dor"><li class="rv">Presente, eletrônico e decoração ficam mais caros a cada dia que o Natal chega perto.</li><li class="rv">As melhores promoções duram poucas horas e acabam no estoque.</li><li class="rv">Ninguém tem tempo de ficar procurando cupom e comparando preço.</li></ul>
     <p class="sol rv">No Deu Natal a gente faz essa caça por você e manda só o que vale a pena.</p>
   </section>
 
@@ -276,15 +299,23 @@ footer{text-align:center;font-size:12.5px;color:var(--mut);padding:24px 18px 8px
   <a class="ver js-ver" href="https://www.mercadolivre.com.br/p/MLB27594706" target="_blank" rel="noopener nofollow">Ver no Mercado Livre ↗</a>
 </article>
 <article class="of rv">
-  <a class="of-img js-ver" href="https://www.mercadolivre.com.br/p/MLB81243188" target="_blank" rel="noopener nofollow"><img src="o2.webp" alt="Árvore Pinheiro Canadense Luxo 1,80 m" width="180" height="180" loading="lazy"><b class="off">-67%</b></a>
-  <h3>Árvore Pinheiro Canadense Luxo 1,80 m</h3>
-  <p class="de">De <s>R$ 600,00</s></p>
-  <p class="por">R$ 199,97</p>
-  <p class="eco">Você economiza R$ 400,03</p>
-  <a class="ver js-ver" href="https://www.mercadolivre.com.br/p/MLB81243188" target="_blank" rel="noopener nofollow">Ver no Mercado Livre ↗</a>
+  <a class="of-img js-ver" href="https://www.mercadolivre.com.br/p/MLB28717101" target="_blank" rel="noopener nofollow"><img src="o2.webp" alt="Cama elástica pula-pula infantil" width="180" height="180" loading="lazy"><b class="off">-65%</b></a>
+  <h3>Cama elástica pula-pula infantil</h3>
+  <p class="de">De <s>R$ 659,00</s></p>
+  <p class="por">R$ 227,90</p>
+  <p class="eco">Você economiza R$ 431,10</p>
+  <a class="ver js-ver" href="https://www.mercadolivre.com.br/p/MLB28717101" target="_blank" rel="noopener nofollow">Ver no Mercado Livre ↗</a>
 </article>
 <article class="of rv">
-  <a class="of-img js-ver" href="https://produto.mercadolivre.com.br/MLB-5437115001" target="_blank" rel="noopener nofollow"><img src="o3.webp" alt="Cordão de luz LED 30 m com 300 LEDs" width="180" height="180" loading="lazy"><b class="off">-54%</b></a>
+  <a class="of-img js-ver" href="https://www.mercadolivre.com.br/p/MLB43753027" target="_blank" rel="noopener nofollow"><img src="o3.webp" alt="Kit Eudora Siàge Pro Cronology" width="180" height="180" loading="lazy"><b class="off">-54%</b></a>
+  <h3>Kit Eudora Siàge Pro Cronology</h3>
+  <p class="de">De <s>R$ 108,91</s></p>
+  <p class="por">R$ 49,99</p>
+  <p class="eco">Você economiza R$ 58,92</p>
+  <a class="ver js-ver" href="https://www.mercadolivre.com.br/p/MLB43753027" target="_blank" rel="noopener nofollow">Ver no Mercado Livre ↗</a>
+</article>
+<article class="of rv">
+  <a class="of-img js-ver" href="https://produto.mercadolivre.com.br/MLB-5437115001" target="_blank" rel="noopener nofollow"><img src="o4.webp" alt="Cordão de luz LED 30 m com 300 LEDs" width="180" height="180" loading="lazy"><b class="off">-54%</b></a>
   <h3>Cordão de luz LED 30 m com 300 LEDs</h3>
   <p class="de">De <s>R$ 129,00</s></p>
   <p class="por">R$ 59,00</p>
@@ -292,28 +323,36 @@ footer{text-align:center;font-size:12.5px;color:var(--mut);padding:24px 18px 8px
   <a class="ver js-ver" href="https://produto.mercadolivre.com.br/MLB-5437115001" target="_blank" rel="noopener nofollow">Ver no Mercado Livre ↗</a>
 </article>
 <article class="of rv">
-  <a class="of-img js-ver" href="https://produto.mercadolivre.com.br/MLB-4220433263" target="_blank" rel="noopener nofollow"><img src="o4.webp" alt="Árvore de Natal decorada 90 cm" width="180" height="180" loading="lazy"><b class="off">-53%</b></a>
-  <h3>Árvore de Natal decorada 90 cm</h3>
-  <p class="de">De <s>R$ 110,80</s></p>
-  <p class="por">R$ 51,90</p>
-  <p class="eco">Você economiza R$ 58,90</p>
-  <a class="ver js-ver" href="https://produto.mercadolivre.com.br/MLB-4220433263" target="_blank" rel="noopener nofollow">Ver no Mercado Livre ↗</a>
+  <a class="of-img js-ver" href="https://www.mercadolivre.com.br/p/MLB38277443" target="_blank" rel="noopener nofollow"><img src="o5.webp" alt="Echo Spot com Alexa" width="180" height="180" loading="lazy"><b class="off">-47%</b></a>
+  <h3>Echo Spot com Alexa</h3>
+  <p class="de">De <s>R$ 899,00</s></p>
+  <p class="por">R$ 479,00</p>
+  <p class="eco">Você economiza R$ 420,00</p>
+  <a class="ver js-ver" href="https://www.mercadolivre.com.br/p/MLB38277443" target="_blank" rel="noopener nofollow">Ver no Mercado Livre ↗</a>
 </article>
 <article class="of rv">
-  <a class="of-img js-ver" href="https://www.mercadolivre.com.br/p/MLB79372972" target="_blank" rel="noopener nofollow"><img src="o5.webp" alt="Árvore de Natal 1,80 m com 627 galhos" width="180" height="180" loading="lazy"><b class="off">-47%</b></a>
-  <h3>Árvore de Natal 1,80 m com 627 galhos</h3>
-  <p class="de">De <s>R$ 241,90</s></p>
-  <p class="por">R$ 128,20</p>
-  <p class="eco">Você economiza R$ 113,70</p>
-  <a class="ver js-ver" href="https://www.mercadolivre.com.br/p/MLB79372972" target="_blank" rel="noopener nofollow">Ver no Mercado Livre ↗</a>
+  <a class="of-img js-ver" href="https://www.mercadolivre.com.br/p/MLB53658747" target="_blank" rel="noopener nofollow"><img src="o6.webp" alt="Caixa de som Bluetooth 200 W" width="180" height="180" loading="lazy"><b class="off">-44%</b></a>
+  <h3>Caixa de som Bluetooth 200 W</h3>
+  <p class="de">De <s>R$ 1.995,00</s></p>
+  <p class="por">R$ 1.119,00</p>
+  <p class="eco">Você economiza R$ 876,00</p>
+  <a class="ver js-ver" href="https://www.mercadolivre.com.br/p/MLB53658747" target="_blank" rel="noopener nofollow">Ver no Mercado Livre ↗</a>
 </article>
 <article class="of rv">
-  <a class="of-img js-ver" href="https://produto.mercadolivre.com.br/MLB-6835889260" target="_blank" rel="noopener nofollow"><img src="o6.webp" alt="Kit enfeites de Natal bolas e renas" width="180" height="180" loading="lazy"><b class="off">-38%</b></a>
-  <h3>Kit enfeites de Natal bolas e renas</h3>
-  <p class="de">De <s>R$ 156,00</s></p>
-  <p class="por">R$ 96,00</p>
-  <p class="eco">Você economiza R$ 60,00</p>
-  <a class="ver js-ver" href="https://produto.mercadolivre.com.br/MLB-6835889260" target="_blank" rel="noopener nofollow">Ver no Mercado Livre ↗</a>
+  <a class="of-img js-ver" href="https://www.mercadolivre.com.br/p/MLB51857019" target="_blank" rel="noopener nofollow"><img src="o7.webp" alt="Perfume Rabanne Million Gold Elixir" width="180" height="180" loading="lazy"><b class="off">-41%</b></a>
+  <h3>Perfume Rabanne Million Gold Elixir</h3>
+  <p class="de">De <s>R$ 1.248,00</s></p>
+  <p class="por">R$ 735,99</p>
+  <p class="eco">Você economiza R$ 512,01</p>
+  <a class="ver js-ver" href="https://www.mercadolivre.com.br/p/MLB51857019" target="_blank" rel="noopener nofollow">Ver no Mercado Livre ↗</a>
+</article>
+<article class="of rv">
+  <a class="of-img js-ver" href="https://www.mercadolivre.com.br/p/MLB18568479" target="_blank" rel="noopener nofollow"><img src="o8.webp" alt="Boneca Bebê Reborn Brastoy" width="180" height="180" loading="lazy"><b class="off">-41%</b></a>
+  <h3>Boneca Bebê Reborn Brastoy</h3>
+  <p class="de">De <s>R$ 239,00</s></p>
+  <p class="por">R$ 139,98</p>
+  <p class="eco">Você economiza R$ 99,02</p>
+  <a class="ver js-ver" href="https://www.mercadolivre.com.br/p/MLB18568479" target="_blank" rel="noopener nofollow">Ver no Mercado Livre ↗</a>
 </article>
     </div>
     <p class="note">Preços consultados no Mercado Livre em 14/12/2026. Promoção muda rápido: no grupo você fica sabendo na hora.</p>
@@ -334,13 +373,13 @@ footer{text-align:center;font-size:12.5px;color:var(--mut);padding:24px 18px 8px
 <div class="msg" style="--i:1">
   <b class="who">Deu Natal</b>
   <img src="o3.webp" alt="" width="120" height="120" loading="lazy">
-  <p>🔥 <b>Cordão de luz LED 30 m com 300 LEDs</b><br>❌ De <s>R$ 129,00</s><br>✅ Por <b>R$ 59,00</b> (-54%)<br>🛒 <u>link da oferta</u></p>
+  <p>🔥 <b>Kit Eudora Siàge Pro Cronology</b><br>❌ De <s>R$ 108,91</s><br>✅ Por <b>R$ 49,99</b> (-54%)<br>🛒 <u>link da oferta</u></p>
   <time>9:32</time>
 </div>
 <div class="msg" style="--i:2">
   <b class="who">Deu Natal</b>
   <img src="o2.webp" alt="" width="120" height="120" loading="lazy">
-  <p>🔥 <b>Árvore Pinheiro Canadense Luxo 1,80 m</b><br>❌ De <s>R$ 600,00</s><br>✅ Por <b>R$ 199,97</b> (-67%)<br>🛒 <u>link da oferta</u></p>
+  <p>🔥 <b>Cama elástica pula-pula infantil</b><br>❌ De <s>R$ 659,00</s><br>✅ Por <b>R$ 227,90</b> (-65%)<br>🛒 <u>link da oferta</u></p>
   <time>10:15</time>
 </div></div>
       </div>
@@ -355,7 +394,7 @@ footer{text-align:center;font-size:12.5px;color:var(--mut);padding:24px 18px 8px
       <li class="rv"><b>Toque em "Entrar no grupo"</b><span>Pronto, você já está dentro. Sem cadastro e sem pagar nada.</span></li>
       <li class="rv"><b>Receba os achados e compre só o que quiser</b><span>Você compra direto na loja, com a garantia dela.</span></li>
     </ol>
-    <ul class="cats rv"><li>🎁 Presentes</li><li>🎄 Árvores e enfeites</li><li>✨ Luzes e decoração</li><li>🍽️ Coisas pra ceia</li></ul>
+    <ul class="cats rv"><li>🎁 Presentes</li><li>🎧 Eletrônicos</li><li>💄 Beleza e perfume</li><li>🧸 Brinquedos</li><li>🎄 Decoração</li><li>🍽️ Ceia e cozinha</li></ul>
   </section>
 
   <section>
@@ -364,24 +403,34 @@ footer{text-align:center;font-size:12.5px;color:var(--mut);padding:24px 18px 8px
   </section>
 
   <div class="final rv" style="--fb:url(f4.webp)">
-    <div class="mfin" aria-hidden="true"><svg class="masc" viewBox="0 0 160 180" role="img" aria-label="Mascote Presentinho acenando">
-  <ellipse cx="80" cy="172" rx="46" ry="7" fill="rgba(0,0,0,.18)" class="shadow"/>
+    <div class="mfin" aria-hidden="true"><svg class="masc" viewBox="0 0 200 220" role="img" aria-label="Noelzinho, um Papai Noel acenando">
+  <ellipse class="shadow" cx="100" cy="212" rx="62" ry="7" fill="rgba(0,0,0,.2)"/>
   <g class="body">
-    <g class="arm arm-r"><path d="M126 104c14-8 22-22 24-36" stroke="#b5121a" stroke-width="11" stroke-linecap="round" fill="none"/><circle cx="150" cy="64" r="9" fill="#fff"/></g>
-    <path d="M34 106c-12 6-18 18-18 30" stroke="#b5121a" stroke-width="11" stroke-linecap="round" fill="none"/><circle cx="16" cy="138" r="9" fill="#fff"/>
-    <rect x="28" y="72" width="104" height="92" rx="14" fill="#e3172a"/>
-    <rect x="28" y="72" width="104" height="92" rx="14" fill="url(#gl)" opacity=".35"/>
-    <rect x="72" y="72" width="16" height="92" fill="#ffd23f"/>
-    <rect x="22" y="62" width="116" height="24" rx="8" fill="#ff3b4a"/>
-    <rect x="72" y="62" width="16" height="24" fill="#ffc400"/>
-    <g class="eye"><ellipse cx="56" cy="112" rx="7" ry="9" fill="#2e100e"/><circle cx="58" cy="109" r="2.5" fill="#fff"/></g>
-    <g class="eye"><ellipse cx="104" cy="112" rx="7" ry="9" fill="#2e100e"/><circle cx="106" cy="109" r="2.5" fill="#fff"/></g>
-    <circle cx="44" cy="128" r="7" fill="#ff8a95" opacity=".7"/><circle cx="116" cy="128" r="7" fill="#ff8a95" opacity=".7"/>
-    <path d="M66 130q14 14 28 0" stroke="#2e100e" stroke-width="5" stroke-linecap="round" fill="none"/>
-    <g class="hat"><path d="M38 64c4-34 36-50 64-38 12 6 18 18 22 30l-10 6c-6-12-14-18-26-20z" fill="#e3172a"/>
-      <path d="M30 66c20-10 70-12 96-2v12c-28-10-74-8-96 2z" fill="#fff"/><circle cx="118" cy="56" r="11" fill="#fff"/></g>
+    <g class="sack"><path d="M18 150c-6-30 10-52 30-52s34 22 28 52c-3 16-14 22-29 22s-26-6-29-22z" fill="#8a5a2b"/>
+      <path d="M30 104c10-8 26-8 36 0" stroke="#5e3b18" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <rect x="34" y="84" width="16" height="16" rx="2" fill="#1faa59"/><rect x="40" y="84" width="4" height="16" fill="#ffd23f"/>
+      <rect x="50" y="88" width="14" height="13" rx="2" fill="#2f7de1"/><rect x="55" y="88" width="4" height="13" fill="#fff"/></g>
+    <rect x="80" y="178" width="16" height="22" rx="4" fill="#c4161c"/><rect x="104" y="178" width="16" height="22" rx="4" fill="#c4161c"/>
+    <path d="M74 198h26v10H70a4 4 0 0 1 4-10z" fill="#1f1414"/><path d="M100 198h26a4 4 0 0 1 4 10h-30z" fill="#1f1414"/>
+    <ellipse cx="100" cy="150" rx="46" ry="40" fill="#e3172a"/>
+    <rect x="96" y="112" width="8" height="74" fill="#fff" opacity=".95"/>
+    <rect x="54" y="152" width="92" height="12" fill="#1f1414"/><rect x="90" y="149" width="20" height="18" rx="3" fill="#ffd23f"/><rect x="95" y="153" width="10" height="10" rx="1" fill="#1f1414"/>
+    <path d="M58 182q42 12 84 0" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round"/>
+    <path d="M62 132c-12 6-18 14-20 24" stroke="#e3172a" stroke-width="14" stroke-linecap="round" fill="none"/><circle cx="42" cy="158" r="8" fill="#fff"/>
+    <g class="arm arm-r"><path d="M140 130c14-6 22-18 26-32" stroke="#e3172a" stroke-width="14" stroke-linecap="round" fill="none"/>
+      <circle cx="167" cy="94" r="9" fill="#fff"/></g>
+    <circle cx="100" cy="82" r="34" fill="#ffd4b8"/>
+    <path d="M66 86c2 34 22 50 34 50s32-16 34-50c-8 6-18 8-34 8s-26-2-34-8z" fill="#fff"/>
+    <path class="mouth" d="M92 102q8 7 16 0" stroke="#7a2e1f" stroke-width="3.5" fill="#c0392b" stroke-linecap="round"/>
+    <ellipse cx="100" cy="88" rx="8" ry="6.5" fill="#f6a38a"/>
+    <path d="M82 94q8-6 16 0" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M102 94q8-6 16 0" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <g class="eye"><ellipse cx="88" cy="74" rx="4.5" ry="6" fill="#2e100e"/><circle cx="89.5" cy="72" r="1.6" fill="#fff"/></g>
+    <g class="eye"><ellipse cx="112" cy="74" rx="4.5" ry="6" fill="#2e100e"/><circle cx="113.5" cy="72" r="1.6" fill="#fff"/></g>
+    <circle cx="80" cy="86" r="5" fill="#ff8a8a" opacity=".55"/><circle cx="120" cy="86" r="5" fill="#ff8a8a" opacity=".55"/>
+    <path d="M80 64q8-5 14-1M106 63q6-4 14 1" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <g class="hat"><path d="M66 62c2-30 26-46 52-38 14 5 24 18 28 34l-14 4c-6-14-16-20-30-20z" fill="#e3172a"/>
+      <rect x="62" y="54" width="76" height="16" rx="8" fill="#fff"/><circle class="pom" cx="148" cy="60" r="10" fill="#fff"/></g>
   </g>
-  <defs><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
 </svg></div>
     <h2>A próxima promoção pode ser a que você estava esperando</h2>
     <p>Quem está no grupo vê primeiro. Quem não está, paga mais caro.</p>
